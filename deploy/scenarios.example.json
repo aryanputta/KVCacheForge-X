@@ -1,0 +1,47 @@
+[
+  {
+    "name": "steady-shared-prefix",
+    "weight": 1.0,
+    "notes": "Nominal prompt-sharing workload."
+  },
+  {
+    "name": "burst-storm",
+    "weight": 1.35,
+    "arrival_burst_factor": 3.0,
+    "network_delay_scale": 1.2,
+    "notes": "Burst traffic compresses arrival gaps and raises routing pressure."
+  },
+  {
+    "name": "long-context-pressure",
+    "weight": 1.25,
+    "prompt_scale": 2.5,
+    "decode_scale": 1.3,
+    "kv_capacity_scale": 0.75,
+    "hbm_bandwidth_scale": 0.9,
+    "notes": "Long prompts expose KV growth and memory pressure."
+  },
+  {
+    "name": "network-slowdown",
+    "weight": 1.15,
+    "network_delay_scale": 2.2,
+    "failed_nodes": 1,
+    "notes": "RDMA slowdown and one failed node stress shared-cache routing."
+  },
+  {
+    "name": "power-throttle",
+    "weight": 1.1,
+    "hbm_bandwidth_scale": 0.82,
+    "prefill_speed_scale": 0.88,
+    "decode_speed_scale": 0.84,
+    "power_scale": 1.1,
+    "notes": "Thermal or power throttling lowers effective throughput."
+  },
+  {
+    "name": "latency-budget-saturation",
+    "weight": 1.2,
+    "arrival_burst_factor": 2.2,
+    "prompt_scale": 1.1,
+    "decode_scale": 1.15,
+    "notes": "NIM-style concurrency pressure where throughput must rise without blowing TTFT and p99."
+  }
+]

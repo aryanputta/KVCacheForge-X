@@ -1,0 +1,38 @@
+{
+  "name": "compute-amplified",
+  "cache": {
+    "eviction_policy": "prefix_priority",
+    "capacity_tokens": 24000,
+    "page_size_tokens": 128,
+    "reserve_tokens": 4096,
+    "prefix_reuse": true,
+    "remote_shared_cache": true,
+    "predictive_warming": true,
+    "adaptive_page_sizing": true,
+    "sliding_window_tokens": 4096,
+    "quantization_bits": 8
+  },
+  "scheduler": {
+    "policy": "adaptive",
+    "batching_window_ms": 2.0,
+    "decode_lane_reserve_pct": 0.15
+  },
+  "kernel": {
+    "persistent_attention": true,
+    "sliding_window_attention": true,
+    "async_memcpy": true,
+    "kv_gather_fusion": true,
+    "cuda_graph_replay": true,
+    "custom_speedup": 1.06
+  },
+  "distributed_cache": {
+    "enabled": true,
+    "rdma_bandwidth_gbps": 200,
+    "remote_hit_penalty_ms": 0.45,
+    "smartnic_prefetch": true,
+    "prefetch_gain": 0.2
+  },
+  "enable_lpx_offload": true,
+  "notes": "Target profile for mixed prompt-sharing and bursty enterprise workloads."
+}
+

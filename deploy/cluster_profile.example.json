@@ -1,0 +1,20 @@
+{
+  "name": "blackwell-like-pool",
+  "node_count": 2,
+  "gpus_per_node": 4,
+  "prefill_tokens_per_s": 24000,
+  "decode_tokens_per_s": 1600,
+  "hbm_bandwidth_gbps": 3200,
+  "kv_bytes_per_token": 262144,
+  "gpu_power_w": 700,
+  "idle_power_w": 95,
+  "rack_rdma_bandwidth_gbps": 200,
+  "lpx": {
+    "enabled": true,
+    "ffn_tokens_per_s": 5200,
+    "transfer_bandwidth_gbps": 320,
+    "deterministic_pipeline_latency_ms": 0.2,
+    "power_w": 135
+  }
+}
+
