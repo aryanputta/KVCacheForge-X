@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from benchmarks.serve_transformers import load_prompts, percentile
 from benchmarks.scenarios import default_scenarios, run_strategy_matrix, summarize_iterations
 from benchmarks.recommender import generate_candidate_strategies, rank_candidate_strategies, recommend_optimizations
 from benchmarks.simulator import build_gpu_only_baseline, compute_baseline_delta, run_benchmark
@@ -256,3 +257,18 @@ def test_serving_benchmark_result_rejects_inverted_percentiles() -> None:
             measured_iterations=3,
             command="python run.py",
         )
+
+
+def test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency(tmp_path: Path) -> None:
+    prompt_file = tmp_path / "prompts.txt"
+    prompt_file.write_text("alpha\n\nbeta\n", encoding="utf-8")
+
+    prompts = load_prompts(prompt_file, prompt_count=5)
+
+    assert prompts == ["alpha", "beta", "alpha", "beta", "alpha"]
+
+
+def test_transformers_adapter_percentile_handles_small_samples() -> None:
+    assert percentile([3.0], 95) == 3.0
+    assert percentile([1.0, 2.0, 3.0], 50) == 2.0
+    assert percentile([1.0, 2.0, 3.0], 95) > 2.0

@@ -9,7 +9,7 @@
       "source_file": "distributed_cache/__init__.py",
       "source_location": "L1",
       "id": "distributed_cache_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -17,7 +17,7 @@
       "file_type": "rationale",
       "source_file": "schedulers/__init__.py",
       "source_location": "L1",
-      "community": 7,
+      "community": 6,
       "norm_label": "request scheduling policies.",
       "id": "init_rationale_1"
     },
@@ -45,7 +45,7 @@
       "source_file": "lpx_runtime/__init__.py",
       "source_location": "L1",
       "id": "lpx_runtime_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "lpx_runtime/offload.py",
       "source_location": "L1",
       "id": "lpx_runtime_offload_py",
-      "community": 5,
+      "community": 0,
       "norm_label": "offload.py"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "lpx_runtime/offload.py",
       "source_location": "L9",
       "id": "offload_offloadresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "offloadresult"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "lpx_runtime/offload.py",
       "source_location": "L16",
       "id": "offload_apply_lpx_offload",
-      "community": 5,
+      "community": 0,
       "norm_label": "apply_lpx_offload()"
     },
     {
@@ -81,116 +81,134 @@
       "source_file": "tests/test_platform.py",
       "source_location": "L1",
       "id": "tests_test_platform_py",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_platform.py"
     },
     {
       "label": "_workload()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L25",
+      "source_location": "L26",
       "id": "test_platform_workload",
-      "community": 4,
+      "community": 5,
       "norm_label": "_workload()"
     },
     {
       "label": "_cluster()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L36",
+      "source_location": "L37",
       "id": "test_platform_cluster",
-      "community": 4,
+      "community": 5,
       "norm_label": "_cluster()"
     },
     {
       "label": "test_compute_amplified_strategy_beats_gpu_only_baseline()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L50",
+      "source_location": "L51",
       "id": "test_platform_test_compute_amplified_strategy_beats_gpu_only_baseline",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_compute_amplified_strategy_beats_gpu_only_baseline()"
     },
     {
       "label": "test_tuner_ranks_multiple_strategies()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L85",
+      "source_location": "L86",
       "id": "test_platform_test_tuner_ranks_multiple_strategies",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_tuner_ranks_multiple_strategies()"
     },
     {
       "label": "test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L104",
+      "source_location": "L105",
       "id": "test_platform_test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit()"
     },
     {
       "label": "test_cache_state_skips_persistence_when_prefix_reuse_is_disabled()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L122",
+      "source_location": "L123",
       "id": "test_platform_test_cache_state_skips_persistence_when_prefix_reuse_is_disabled",
-      "community": 0,
+      "community": 4,
       "norm_label": "test_cache_state_skips_persistence_when_prefix_reuse_is_disabled()"
     },
     {
       "label": "test_baseline_delta_report_mode_emits_control_comparison()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L135",
+      "source_location": "L136",
       "id": "test_platform_test_baseline_delta_report_mode_emits_control_comparison",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_baseline_delta_report_mode_emits_control_comparison()"
     },
     {
       "label": "test_paper_backed_strategy_matrix_surfaces_research_basis()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L169",
+      "source_location": "L170",
       "id": "test_platform_test_paper_backed_strategy_matrix_surfaces_research_basis",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_paper_backed_strategy_matrix_surfaces_research_basis()"
     },
     {
       "label": "test_iteration_report_tracks_scenario_winners()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L193",
+      "source_location": "L194",
       "id": "test_platform_test_iteration_report_tracks_scenario_winners",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_iteration_report_tracks_scenario_winners()"
     },
     {
       "label": "test_example_scenario_pack_loads()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L213",
+      "source_location": "L214",
       "id": "test_platform_test_example_scenario_pack_loads",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_example_scenario_pack_loads()"
     },
     {
       "label": "test_serving_benchmark_result_contract_accepts_missing_hardware_counters()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L220",
+      "source_location": "L221",
       "id": "test_platform_test_serving_benchmark_result_contract_accepts_missing_hardware_counters",
-      "community": 3,
+      "community": 1,
       "norm_label": "test_serving_benchmark_result_contract_accepts_missing_hardware_counters()"
     },
     {
       "label": "test_serving_benchmark_result_rejects_inverted_percentiles()",
       "file_type": "code",
       "source_file": "tests/test_platform.py",
-      "source_location": "L242",
+      "source_location": "L243",
       "id": "test_platform_test_serving_benchmark_result_rejects_inverted_percentiles",
-      "community": 3,
+      "community": 1,
       "norm_label": "test_serving_benchmark_result_rejects_inverted_percentiles()"
+    },
+    {
+      "label": "test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency()",
+      "file_type": "code",
+      "source_file": "tests/test_platform.py",
+      "source_location": "L262",
+      "id": "test_platform_test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency",
+      "community": 7,
+      "norm_label": "test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency()"
+    },
+    {
+      "label": "test_transformers_adapter_percentile_handles_small_samples()",
+      "file_type": "code",
+      "source_file": "tests/test_platform.py",
+      "source_location": "L271",
+      "id": "test_platform_test_transformers_adapter_percentile_handles_small_samples",
+      "community": 7,
+      "norm_label": "test_transformers_adapter_percentile_handles_small_samples()"
     },
     {
       "label": "__init__.py",
@@ -198,7 +216,7 @@
       "source_file": "quantization/__init__.py",
       "source_location": "L1",
       "id": "quantization_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -207,7 +225,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L1",
       "id": "quantization_policies_py",
-      "community": 5,
+      "community": 9,
       "norm_label": "policies.py"
     },
     {
@@ -216,7 +234,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L4",
       "id": "policies_kv_compression_factor",
-      "community": 5,
+      "community": 9,
       "norm_label": "kv_compression_factor()"
     },
     {
@@ -225,7 +243,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L8",
       "id": "policies_effective_kv_bytes_per_token",
-      "community": 5,
+      "community": 9,
       "norm_label": "effective_kv_bytes_per_token()"
     },
     {
@@ -234,7 +252,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L12",
       "id": "policies_quality_guardrail_penalty",
-      "community": 5,
+      "community": 9,
       "norm_label": "quality_guardrail_penalty()"
     },
     {
@@ -243,7 +261,7 @@
       "source_file": "cache_engine/__init__.py",
       "source_location": "L1",
       "id": "cache_engine_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -252,7 +270,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L1",
       "id": "cache_engine_policies_py",
-      "community": 9,
+      "community": 4,
       "norm_label": "policies.py"
     },
     {
@@ -261,7 +279,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L11",
       "id": "policies_cacheentry",
-      "community": 9,
+      "community": 4,
       "norm_label": "cacheentry"
     },
     {
@@ -270,7 +288,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L24",
       "id": "policies_allocated_tokens",
-      "community": 9,
+      "community": 4,
       "norm_label": "allocated_tokens()"
     },
     {
@@ -279,7 +297,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L29",
       "id": "policies_lookupresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "lookupresult"
     },
     {
@@ -288,7 +306,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L36",
       "id": "policies_cachestate",
-      "community": 0,
+      "community": 4,
       "norm_label": "cachestate"
     },
     {
@@ -297,7 +315,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L37",
       "id": "policies_cachestate_init",
-      "community": 0,
+      "community": 4,
       "norm_label": ".__init__()"
     },
     {
@@ -324,7 +342,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L105",
       "id": "policies_cachestate_store",
-      "community": 0,
+      "community": 4,
       "norm_label": ".store()"
     },
     {
@@ -333,7 +351,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L128",
       "id": "policies_cachestate_page_size_tokens_for",
-      "community": 0,
+      "community": 4,
       "norm_label": ".page_size_tokens_for()"
     },
     {
@@ -342,7 +360,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L137",
       "id": "policies_cachestate_current_allocated_tokens",
-      "community": 0,
+      "community": 4,
       "norm_label": ".current_allocated_tokens()"
     },
     {
@@ -351,7 +369,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L140",
       "id": "policies_cachestate_current_live_tokens",
-      "community": 0,
+      "community": 4,
       "norm_label": ".current_live_tokens()"
     },
     {
@@ -360,7 +378,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L143",
       "id": "policies_cachestate_total_allocated_tokens",
-      "community": 0,
+      "community": 4,
       "norm_label": ".total_allocated_tokens()"
     },
     {
@@ -378,7 +396,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L157",
       "id": "policies_cachestate_ensure_capacity",
-      "community": 0,
+      "community": 4,
       "norm_label": "._ensure_capacity()"
     },
     {
@@ -387,7 +405,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L165",
       "id": "policies_cachestate_pick_victim",
-      "community": 0,
+      "community": 4,
       "norm_label": "._pick_victim()"
     },
     {
@@ -396,7 +414,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L175",
       "id": "policies_cachestate_prefix_priority_score",
-      "community": 0,
+      "community": 4,
       "norm_label": "._prefix_priority_score()"
     },
     {
@@ -405,7 +423,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L180",
       "id": "policies_cachestate_sla_priority_score",
-      "community": 0,
+      "community": 4,
       "norm_label": "._sla_priority_score()"
     },
     {
@@ -414,7 +432,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L185",
       "id": "policies_cachestate_burst_reserve_victim",
-      "community": 0,
+      "community": 4,
       "norm_label": "._burst_reserve_victim()"
     },
     {
@@ -423,7 +441,7 @@
       "source_file": "dashboards/__init__.py",
       "source_location": "L1",
       "id": "dashboards_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -432,7 +450,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L1",
       "id": "dashboards_reports_py",
-      "community": 1,
+      "community": 2,
       "norm_label": "reports.py"
     },
     {
@@ -441,7 +459,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L14",
       "id": "reports_render_summary_report",
-      "community": 4,
+      "community": 5,
       "norm_label": "render_summary_report()"
     },
     {
@@ -450,7 +468,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L93",
       "id": "reports_render_tuning_report",
-      "community": 1,
+      "community": 2,
       "norm_label": "render_tuning_report()"
     },
     {
@@ -459,7 +477,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L112",
       "id": "reports_render_matrix_report",
-      "community": 1,
+      "community": 2,
       "norm_label": "render_matrix_report()"
     },
     {
@@ -468,7 +486,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L137",
       "id": "reports_render_iteration_report",
-      "community": 1,
+      "community": 2,
       "norm_label": "render_iteration_report()"
     },
     {
@@ -477,7 +495,7 @@
       "source_file": "benchmarks/paper_profiles.py",
       "source_location": "L1",
       "id": "benchmarks_paper_profiles_py",
-      "community": 8,
+      "community": 10,
       "norm_label": "paper_profiles.py"
     },
     {
@@ -486,7 +504,7 @@
       "source_file": "benchmarks/paper_profiles.py",
       "source_location": "L6",
       "id": "paper_profiles_build_paper_backed_strategies",
-      "community": 8,
+      "community": 10,
       "norm_label": "build_paper_backed_strategies()"
     },
     {
@@ -495,7 +513,7 @@
       "source_file": "benchmarks/paper_profiles.py",
       "source_location": "L146",
       "id": "paper_profiles_clone",
-      "community": 8,
+      "community": 10,
       "norm_label": "_clone()"
     },
     {
@@ -504,7 +522,7 @@
       "source_file": "benchmarks/paper_profiles.py",
       "source_location": "L154",
       "id": "paper_profiles_dedupe_by_name",
-      "community": 8,
+      "community": 10,
       "norm_label": "_dedupe_by_name()"
     },
     {
@@ -513,7 +531,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L1",
       "id": "benchmarks_scenarios_py",
-      "community": 6,
+      "community": 8,
       "norm_label": "scenarios.py"
     },
     {
@@ -522,7 +540,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L19",
       "id": "scenarios_default_scenarios",
-      "community": 1,
+      "community": 2,
       "norm_label": "default_scenarios()"
     },
     {
@@ -531,7 +549,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L65",
       "id": "scenarios_apply_scenario",
-      "community": 6,
+      "community": 8,
       "norm_label": "apply_scenario()"
     },
     {
@@ -540,7 +558,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L77",
       "id": "scenarios_run_strategy_matrix",
-      "community": 6,
+      "community": 8,
       "norm_label": "run_strategy_matrix()"
     },
     {
@@ -549,7 +567,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L108",
       "id": "scenarios_summarize_iterations",
-      "community": 6,
+      "community": 1,
       "norm_label": "summarize_iterations()"
     },
     {
@@ -558,7 +576,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L146",
       "id": "scenarios_apply_request_transforms",
-      "community": 6,
+      "community": 8,
       "norm_label": "_apply_request_transforms()"
     },
     {
@@ -567,7 +585,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L161",
       "id": "scenarios_apply_cluster_transforms",
-      "community": 6,
+      "community": 8,
       "norm_label": "_apply_cluster_transforms()"
     },
     {
@@ -576,7 +594,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L172",
       "id": "scenarios_apply_strategy_transforms",
-      "community": 6,
+      "community": 8,
       "norm_label": "_apply_strategy_transforms()"
     },
     {
@@ -585,7 +603,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L179",
       "id": "scenarios_weighted_score",
-      "community": 6,
+      "community": 8,
       "norm_label": "_weighted_score()"
     },
     {
@@ -594,8 +612,80 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L193",
       "id": "scenarios_find_iteration_gaps",
-      "community": 6,
+      "community": 1,
       "norm_label": "_find_iteration_gaps()"
+    },
+    {
+      "label": "serve_transformers.py",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L1",
+      "id": "benchmarks_serve_transformers_py",
+      "community": 7,
+      "norm_label": "serve_transformers.py"
+    },
+    {
+      "label": "percentile()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L14",
+      "id": "serve_transformers_percentile",
+      "community": 7,
+      "norm_label": "percentile()"
+    },
+    {
+      "label": "load_prompts()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L25",
+      "id": "serve_transformers_load_prompts",
+      "community": 7,
+      "norm_label": "load_prompts()"
+    },
+    {
+      "label": "gpu_name()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L34",
+      "id": "serve_transformers_gpu_name",
+      "community": 7,
+      "norm_label": "gpu_name()"
+    },
+    {
+      "label": "cuda_memory_gb()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L40",
+      "id": "serve_transformers_cuda_memory_gb",
+      "community": 7,
+      "norm_label": "cuda_memory_gb()"
+    },
+    {
+      "label": "run_benchmark()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L46",
+      "id": "serve_transformers_run_benchmark",
+      "community": 7,
+      "norm_label": "run_benchmark()"
+    },
+    {
+      "label": "parse_args()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L130",
+      "id": "serve_transformers_parse_args",
+      "community": 7,
+      "norm_label": "parse_args()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L154",
+      "id": "serve_transformers_main",
+      "community": 7,
+      "norm_label": "main()"
     },
     {
       "label": "__init__.py",
@@ -603,7 +693,7 @@
       "source_file": "benchmarks/__init__.py",
       "source_location": "L1",
       "id": "benchmarks_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -621,7 +711,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L32",
       "id": "simulator_livekvallocation",
-      "community": 2,
+      "community": 3,
       "norm_label": "livekvallocation"
     },
     {
@@ -630,7 +720,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L39",
       "id": "simulator_livekvsnapshot",
-      "community": 2,
+      "community": 3,
       "norm_label": "livekvsnapshot"
     },
     {
@@ -639,7 +729,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L44",
       "id": "simulator_livekvtracker",
-      "community": 2,
+      "community": 3,
       "norm_label": "livekvtracker"
     },
     {
@@ -648,7 +738,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L45",
       "id": "simulator_livekvtracker_init",
-      "community": 2,
+      "community": 3,
       "norm_label": ".__init__()"
     },
     {
@@ -657,7 +747,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L49",
       "id": "simulator_livekvtracker_snapshot",
-      "community": 0,
+      "community": 4,
       "norm_label": ".snapshot()"
     },
     {
@@ -666,7 +756,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L58",
       "id": "simulator_livekvtracker_add_allocation",
-      "community": 0,
+      "community": 4,
       "norm_label": ".add_allocation()"
     },
     {
@@ -675,7 +765,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L64",
       "id": "simulator_livekvtracker_prune",
-      "community": 0,
+      "community": 4,
       "norm_label": "._prune()"
     },
     {
@@ -684,7 +774,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L69",
       "id": "simulator_executionplan",
-      "community": 2,
+      "community": 3,
       "norm_label": "executionplan"
     },
     {
@@ -693,7 +783,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L83",
       "id": "simulator_prefillstageresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "prefillstageresult"
     },
     {
@@ -702,7 +792,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L90",
       "id": "simulator_decodestageresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "decodestageresult"
     },
     {
@@ -711,7 +801,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L100",
       "id": "simulator_powerstageresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "powerstageresult"
     },
     {
@@ -729,7 +819,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L194",
       "id": "simulator_build_gpu_only_baseline",
-      "community": 4,
+      "community": 5,
       "norm_label": "build_gpu_only_baseline()"
     },
     {
@@ -738,7 +828,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L235",
       "id": "simulator_compute_baseline_delta",
-      "community": 6,
+      "community": 0,
       "norm_label": "compute_baseline_delta()"
     },
     {
@@ -792,7 +882,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L329",
       "id": "simulator_run_decode_stage",
-      "community": 5,
+      "community": 0,
       "norm_label": "_run_decode_stage()"
     },
     {
@@ -810,7 +900,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L387",
       "id": "simulator_account_cache_stage",
-      "community": 0,
+      "community": 4,
       "norm_label": "_account_cache_stage()"
     },
     {
@@ -837,7 +927,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L472",
       "id": "simulator_safe_pct_delta",
-      "community": 6,
+      "community": 0,
       "norm_label": "_safe_pct_delta()"
     },
     {
@@ -864,7 +954,7 @@
       "source_file": "benchmarks/recommender.py",
       "source_location": "L15",
       "id": "recommender_recommend_optimizations",
-      "community": 4,
+      "community": 1,
       "norm_label": "recommend_optimizations()"
     },
     {
@@ -873,7 +963,7 @@
       "source_file": "benchmarks/recommender.py",
       "source_location": "L68",
       "id": "recommender_generate_candidate_strategies",
-      "community": 1,
+      "community": 2,
       "norm_label": "generate_candidate_strategies()"
     },
     {
@@ -891,7 +981,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_models_py",
-      "community": 3,
+      "community": 1,
       "norm_label": "models.py"
     },
     {
@@ -900,7 +990,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L9",
       "id": "models_evictionpolicy",
-      "community": 2,
+      "community": 3,
       "norm_label": "evictionpolicy"
     },
     {
@@ -909,7 +999,7 @@
       "source_file": "",
       "source_location": "",
       "id": "str",
-      "community": 2,
+      "community": 3,
       "norm_label": "str"
     },
     {
@@ -918,7 +1008,7 @@
       "source_file": "",
       "source_location": "",
       "id": "enum",
-      "community": 2,
+      "community": 3,
       "norm_label": "enum"
     },
     {
@@ -927,7 +1017,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L16",
       "id": "models_schedulerpolicy",
-      "community": 2,
+      "community": 3,
       "norm_label": "schedulerpolicy"
     },
     {
@@ -936,7 +1026,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L23",
       "id": "models_servingbackend",
-      "community": 2,
+      "community": 3,
       "norm_label": "servingbackend"
     },
     {
@@ -945,7 +1035,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L31",
       "id": "models_requesttrace",
-      "community": 2,
+      "community": 3,
       "norm_label": "requesttrace"
     },
     {
@@ -954,7 +1044,7 @@
       "source_file": "",
       "source_location": "",
       "id": "basemodel",
-      "community": 3,
+      "community": 1,
       "norm_label": "basemodel"
     },
     {
@@ -963,7 +1053,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L46",
       "id": "models_lpxconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": "lpxconfig"
     },
     {
@@ -972,7 +1062,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L56",
       "id": "models_clusterconfig",
-      "community": 2,
+      "community": 3,
       "norm_label": "clusterconfig"
     },
     {
@@ -981,7 +1071,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L72",
       "id": "models_total_gpus",
-      "community": 3,
+      "community": 1,
       "norm_label": "total_gpus()"
     },
     {
@@ -990,7 +1080,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L76",
       "id": "models_cacheconfig",
-      "community": 4,
+      "community": 5,
       "norm_label": "cacheconfig"
     },
     {
@@ -999,7 +1089,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L92",
       "id": "models_validate_bits",
-      "community": 3,
+      "community": 1,
       "norm_label": "validate_bits()"
     },
     {
@@ -1008,7 +1098,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L98",
       "id": "models_compression_factor",
-      "community": 3,
+      "community": 1,
       "norm_label": "compression_factor()"
     },
     {
@@ -1017,7 +1107,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L102",
       "id": "models_effective_capacity_tokens",
-      "community": 3,
+      "community": 1,
       "norm_label": "effective_capacity_tokens()"
     },
     {
@@ -1026,7 +1116,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L106",
       "id": "models_distributedcacheconfig",
-      "community": 4,
+      "community": 5,
       "norm_label": "distributedcacheconfig"
     },
     {
@@ -1035,7 +1125,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L116",
       "id": "models_kernelconfig",
-      "community": 2,
+      "community": 3,
       "norm_label": "kernelconfig"
     },
     {
@@ -1044,7 +1134,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L127",
       "id": "models_schedulerconfig",
-      "community": 4,
+      "community": 5,
       "norm_label": "schedulerconfig"
     },
     {
@@ -1053,7 +1143,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L135",
       "id": "models_strategyconfig",
-      "community": 4,
+      "community": 5,
       "norm_label": "strategyconfig"
     },
     {
@@ -1062,7 +1152,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L148",
       "id": "models_requestresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "requestresult"
     },
     {
@@ -1071,7 +1161,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L172",
       "id": "models_benchmarksummary",
-      "community": 2,
+      "community": 3,
       "norm_label": "benchmarksummary"
     },
     {
@@ -1080,7 +1170,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L204",
       "id": "models_servingbenchmarkresult",
-      "community": 3,
+      "community": 1,
       "norm_label": "servingbenchmarkresult"
     },
     {
@@ -1089,7 +1179,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L231",
       "id": "models_validate_non_empty_text",
-      "community": 3,
+      "community": 1,
       "norm_label": "validate_non_empty_text()"
     },
     {
@@ -1098,7 +1188,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L238",
       "id": "models_validate_percentile_order",
-      "community": 3,
+      "community": 1,
       "norm_label": "validate_percentile_order()"
     },
     {
@@ -1107,7 +1197,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L250",
       "id": "models_baselinedelta",
-      "community": 2,
+      "community": 3,
       "norm_label": "baselinedelta"
     },
     {
@@ -1116,7 +1206,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L264",
       "id": "models_recommendation",
-      "community": 3,
+      "community": 1,
       "norm_label": "recommendation"
     },
     {
@@ -1125,7 +1215,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L270",
       "id": "models_outputbundle",
-      "community": 3,
+      "community": 1,
       "norm_label": "outputbundle"
     },
     {
@@ -1134,7 +1224,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L275",
       "id": "models_tuningrecord",
-      "community": 3,
+      "community": 1,
       "norm_label": "tuningrecord"
     },
     {
@@ -1143,7 +1233,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L285",
       "id": "models_schemabundle",
-      "community": 3,
+      "community": 1,
       "norm_label": "schemabundle"
     },
     {
@@ -1152,7 +1242,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L292",
       "id": "models_ensure_non_empty",
-      "community": 3,
+      "community": 1,
       "norm_label": "ensure_non_empty()"
     },
     {
@@ -1161,7 +1251,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L298",
       "id": "models_scenarioconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": "scenarioconfig"
     },
     {
@@ -1170,7 +1260,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L316",
       "id": "models_scenariomatrixrecord",
-      "community": 3,
+      "community": 1,
       "norm_label": "scenariomatrixrecord"
     },
     {
@@ -1179,7 +1269,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L328",
       "id": "models_iterationcandidate",
-      "community": 3,
+      "community": 1,
       "norm_label": "iterationcandidate"
     },
     {
@@ -1188,7 +1278,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L339",
       "id": "models_iterationsummary",
-      "community": 3,
+      "community": 1,
       "norm_label": "iterationsummary"
     },
     {
@@ -1197,7 +1287,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_io_py",
-      "community": 1,
+      "community": 2,
       "norm_label": "io.py"
     },
     {
@@ -1206,7 +1296,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L15",
       "id": "io_load_requests",
-      "community": 1,
+      "community": 2,
       "norm_label": "load_requests()"
     },
     {
@@ -1215,7 +1305,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L24",
       "id": "io_load_jsonl_requests",
-      "community": 1,
+      "community": 2,
       "norm_label": "_load_jsonl_requests()"
     },
     {
@@ -1224,7 +1314,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L35",
       "id": "io_load_csv_requests",
-      "community": 1,
+      "community": 2,
       "norm_label": "_load_csv_requests()"
     },
     {
@@ -1233,7 +1323,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L44",
       "id": "io_load_cluster",
-      "community": 1,
+      "community": 2,
       "norm_label": "load_cluster()"
     },
     {
@@ -1242,7 +1332,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L48",
       "id": "io_load_strategy",
-      "community": 1,
+      "community": 2,
       "norm_label": "load_strategy()"
     },
     {
@@ -1251,7 +1341,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L52",
       "id": "io_load_scenarios",
-      "community": 1,
+      "community": 2,
       "norm_label": "load_scenarios()"
     },
     {
@@ -1260,7 +1350,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L59",
       "id": "io_load_model",
-      "community": 1,
+      "community": 2,
       "norm_label": "_load_model()"
     },
     {
@@ -1269,7 +1359,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L63",
       "id": "io_write_json",
-      "community": 1,
+      "community": 2,
       "norm_label": "write_json()"
     },
     {
@@ -1278,7 +1368,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L71",
       "id": "io_write_markdown",
-      "community": 1,
+      "community": 2,
       "norm_label": "write_markdown()"
     },
     {
@@ -1296,7 +1386,7 @@
       "source_file": "kvcacheforge_x/__init__.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -1305,7 +1395,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_cli_py",
-      "community": 1,
+      "community": 2,
       "norm_label": "cli.py"
     },
     {
@@ -1314,7 +1404,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L25",
       "id": "cli_write_bundle",
-      "community": 1,
+      "community": 2,
       "norm_label": "_write_bundle()"
     },
     {
@@ -1332,7 +1422,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L60",
       "id": "cli_benchmark",
-      "community": 1,
+      "community": 2,
       "norm_label": "benchmark()"
     },
     {
@@ -1341,7 +1431,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L88",
       "id": "cli_tune",
-      "community": 1,
+      "community": 2,
       "norm_label": "tune()"
     },
     {
@@ -1350,7 +1440,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L107",
       "id": "cli_matrix",
-      "community": 1,
+      "community": 2,
       "norm_label": "matrix()"
     },
     {
@@ -1359,7 +1449,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L127",
       "id": "cli_iterate",
-      "community": 1,
+      "community": 2,
       "norm_label": "iterate()"
     },
     {
@@ -1368,7 +1458,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L148",
       "id": "cli_main",
-      "community": 1,
+      "community": 2,
       "norm_label": "main()"
     },
     {
@@ -1377,7 +1467,7 @@
       "source_file": "cuda_kernels/__init__.py",
       "source_location": "L1",
       "id": "cuda_kernels_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -1386,7 +1476,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L1",
       "id": "cuda_kernels_cost_model_py",
-      "community": 5,
+      "community": 0,
       "norm_label": "cost_model.py"
     },
     {
@@ -1395,7 +1485,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L7",
       "id": "cost_model_kernel_speedup_factor",
-      "community": 5,
+      "community": 0,
       "norm_label": "kernel_speedup_factor()"
     },
     {
@@ -1404,7 +1494,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L22",
       "id": "cost_model_estimate_attention_ms_per_token",
-      "community": 5,
+      "community": 0,
       "norm_label": "estimate_attention_ms_per_token()"
     },
     {
@@ -1413,7 +1503,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L47",
       "id": "cost_model_estimate_hbm_stall_pct",
-      "community": 5,
+      "community": 0,
       "norm_label": "estimate_hbm_stall_pct()"
     },
     {
@@ -1422,7 +1512,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L73",
       "id": "cost_model_estimate_l2_hit_rate",
-      "community": 5,
+      "community": 0,
       "norm_label": "estimate_l2_hit_rate()"
     },
     {
@@ -1431,7 +1521,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L88",
       "id": "cost_model_estimate_occupancy_pct",
-      "community": 5,
+      "community": 0,
       "norm_label": "estimate_occupancy_pct()"
     },
     {
@@ -1440,7 +1530,7 @@
       "source_file": "schedulers/__init__.py",
       "source_location": "L1",
       "id": "schedulers_init_py",
-      "community": 7,
+      "community": 6,
       "norm_label": "__init__.py"
     },
     {
@@ -1449,7 +1539,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L1",
       "id": "schedulers_policies_py",
-      "community": 2,
+      "community": 0,
       "norm_label": "policies.py"
     },
     {
@@ -1458,7 +1548,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L11",
       "id": "policies_workerstate",
-      "community": 2,
+      "community": 3,
       "norm_label": "workerstate"
     },
     {
@@ -1467,7 +1557,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L19",
       "id": "policies_localityhint",
-      "community": 2,
+      "community": 3,
       "norm_label": "localityhint"
     },
     {
@@ -1476,7 +1566,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L25",
       "id": "policies_assign_worker",
-      "community": 2,
+      "community": 0,
       "norm_label": "assign_worker()"
     },
     {
@@ -1485,7 +1575,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L45",
       "id": "policies_score_request",
-      "community": 2,
+      "community": 0,
       "norm_label": "_score_request()"
     }
   ],
@@ -1782,7 +1872,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_workload",
@@ -1794,7 +1884,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L36",
+      "source_location": "L37",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_cluster",
@@ -1806,7 +1896,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L50",
+      "source_location": "L51",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_compute_amplified_strategy_beats_gpu_only_baseline",
@@ -1818,7 +1908,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L85",
+      "source_location": "L86",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_tuner_ranks_multiple_strategies",
@@ -1830,7 +1920,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L104",
+      "source_location": "L105",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit",
@@ -1842,7 +1932,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L122",
+      "source_location": "L123",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_cache_state_skips_persistence_when_prefix_reuse_is_disabled",
@@ -1854,7 +1944,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L135",
+      "source_location": "L136",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_baseline_delta_report_mode_emits_control_comparison",
@@ -1866,7 +1956,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L169",
+      "source_location": "L170",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_paper_backed_strategy_matrix_surfaces_research_basis",
@@ -1878,7 +1968,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L193",
+      "source_location": "L194",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_iteration_report_tracks_scenario_winners",
@@ -1890,7 +1980,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L213",
+      "source_location": "L214",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_example_scenario_pack_loads",
@@ -1902,7 +1992,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L220",
+      "source_location": "L221",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_serving_benchmark_result_contract_accepts_missing_hardware_counters",
@@ -1914,7 +2004,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L242",
+      "source_location": "L243",
       "weight": 1.0,
       "_src": "tests_test_platform_py",
       "_tgt": "test_platform_test_serving_benchmark_result_rejects_inverted_percentiles",
@@ -1923,10 +2013,34 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_platform.py",
+      "source_location": "L262",
+      "weight": 1.0,
+      "_src": "tests_test_platform_py",
+      "_tgt": "test_platform_test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency",
+      "source": "tests_test_platform_py",
+      "target": "test_platform_test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_platform.py",
+      "source_location": "L271",
+      "weight": 1.0,
+      "_src": "tests_test_platform_py",
+      "_tgt": "test_platform_test_transformers_adapter_percentile_handles_small_samples",
+      "source": "tests_test_platform_py",
+      "target": "test_platform_test_transformers_adapter_percentile_handles_small_samples",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0,
       "_src": "test_platform_test_compute_amplified_strategy_beats_gpu_only_baseline",
       "_tgt": "test_platform_workload",
@@ -1938,7 +2052,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0,
       "_src": "test_platform_test_tuner_ranks_multiple_strategies",
       "_tgt": "test_platform_workload",
@@ -1950,7 +2064,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "weight": 1.0,
       "_src": "test_platform_test_baseline_delta_report_mode_emits_control_comparison",
       "_tgt": "test_platform_workload",
@@ -1962,7 +2076,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L187",
+      "source_location": "L188",
       "weight": 1.0,
       "_src": "test_platform_test_paper_backed_strategy_matrix_surfaces_research_basis",
       "_tgt": "test_platform_workload",
@@ -1974,7 +2088,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L203",
+      "source_location": "L204",
       "weight": 1.0,
       "_src": "test_platform_test_iteration_report_tracks_scenario_winners",
       "_tgt": "test_platform_workload",
@@ -1998,7 +2112,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0,
       "_src": "test_platform_test_compute_amplified_strategy_beats_gpu_only_baseline",
       "_tgt": "test_platform_cluster",
@@ -2010,7 +2124,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0,
       "_src": "test_platform_test_tuner_ranks_multiple_strategies",
       "_tgt": "test_platform_cluster",
@@ -2022,7 +2136,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "weight": 1.0,
       "_src": "test_platform_test_baseline_delta_report_mode_emits_control_comparison",
       "_tgt": "test_platform_cluster",
@@ -2034,7 +2148,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L187",
+      "source_location": "L188",
       "weight": 1.0,
       "_src": "test_platform_test_paper_backed_strategy_matrix_surfaces_research_basis",
       "_tgt": "test_platform_cluster",
@@ -2046,7 +2160,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_platform.py",
-      "source_location": "L203",
+      "source_location": "L204",
       "weight": 1.0,
       "_src": "test_platform_test_iteration_report_tracks_scenario_winners",
       "_tgt": "test_platform_cluster",
@@ -2737,6 +2851,30 @@
       "_tgt": "models_servingbenchmarkresult",
       "source": "test_platform_test_serving_benchmark_result_rejects_inverted_percentiles",
       "target": "models_servingbenchmarkresult"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_platform.py",
+      "source_location": "L266",
+      "weight": 1.0,
+      "_src": "test_platform_test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency",
+      "_tgt": "serve_transformers_load_prompts",
+      "source": "test_platform_test_transformers_adapter_prompt_loader_repeats_to_requested_concurrency",
+      "target": "serve_transformers_load_prompts"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_platform.py",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_src": "test_platform_test_transformers_adapter_percentile_handles_small_samples",
+      "_tgt": "serve_transformers_percentile",
+      "source": "test_platform_test_transformers_adapter_percentile_handles_small_samples",
+      "target": "serve_transformers_percentile"
     },
     {
       "relation": "contains",
@@ -4141,6 +4279,174 @@
       "_tgt": "cli_iterate",
       "source": "scenarios_summarize_iterations",
       "target": "cli_iterate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_percentile",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_percentile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_load_prompts",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_load_prompts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_gpu_name",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_gpu_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_cuda_memory_gb",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_cuda_memory_gb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_run_benchmark",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_run_benchmark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_parse_args",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_parse_args",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "_src": "benchmarks_serve_transformers_py",
+      "_tgt": "serve_transformers_main",
+      "source": "benchmarks_serve_transformers_py",
+      "target": "serve_transformers_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "_src": "serve_transformers_run_benchmark",
+      "_tgt": "serve_transformers_percentile",
+      "source": "serve_transformers_percentile",
+      "target": "serve_transformers_run_benchmark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_src": "serve_transformers_run_benchmark",
+      "_tgt": "serve_transformers_load_prompts",
+      "source": "serve_transformers_load_prompts",
+      "target": "serve_transformers_run_benchmark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "_src": "serve_transformers_run_benchmark",
+      "_tgt": "serve_transformers_gpu_name",
+      "source": "serve_transformers_gpu_name",
+      "target": "serve_transformers_run_benchmark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_src": "serve_transformers_run_benchmark",
+      "_tgt": "serve_transformers_cuda_memory_gb",
+      "source": "serve_transformers_cuda_memory_gb",
+      "target": "serve_transformers_run_benchmark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "_src": "serve_transformers_main",
+      "_tgt": "serve_transformers_run_benchmark",
+      "source": "serve_transformers_run_benchmark",
+      "target": "serve_transformers_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "_src": "serve_transformers_run_benchmark",
+      "_tgt": "models_servingbenchmarkresult",
+      "source": "serve_transformers_run_benchmark",
+      "target": "models_servingbenchmarkresult"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "benchmarks/serve_transformers.py",
+      "source_location": "L155",
+      "weight": 1.0,
+      "_src": "serve_transformers_main",
+      "_tgt": "serve_transformers_parse_args",
+      "source": "serve_transformers_parse_args",
+      "target": "serve_transformers_main",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",

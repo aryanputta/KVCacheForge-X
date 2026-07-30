@@ -1,0 +1,3 @@
+Explain why KV cache memory grows during long-context LLM inference.
+Summarize the difference between prefill and decode in transformer serving.
+Describe one bottleneck in multi-tenant model serving.

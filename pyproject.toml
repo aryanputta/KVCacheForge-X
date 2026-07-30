@@ -17,6 +17,10 @@ dependencies = [
 dev = [
   "pytest>=8.0.0",
 ]
+serving = [
+  "torch>=2.3",
+  "transformers>=4.44",
+]
 
 [project.scripts]
 kvcacheforgex = "kvcacheforge_x.cli:main"
@@ -39,4 +43,3 @@ include = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-
