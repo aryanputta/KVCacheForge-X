@@ -20,6 +20,14 @@ class SchedulerPolicy(str, Enum):
     RL_PROXY = "rl_proxy"
 
 
+class ServingBackend(str, Enum):
+    HUGGING_FACE_TRANSFORMERS = "huggingface_transformers"
+    VLLM = "vllm"
+    SGLANG = "sglang"
+    TENSORRT_LLM = "tensorrt_llm"
+    LLAMA_CPP = "llama_cpp"
+
+
 class RequestTrace(BaseModel):
     model_config = ConfigDict(validate_assignment=True)
 
@@ -191,6 +199,52 @@ class BenchmarkSummary(BaseModel):
     users_per_gpu: float
     decode_efficiency: float
     makespan_ms: float
+
+
+class ServingBenchmarkResult(BaseModel):
+    model_config = ConfigDict(validate_assignment=True)
+
+    backend: ServingBackend
+    model: str
+    gpu: str
+    prompt_tokens: int = Field(gt=0)
+    decode_tokens: int = Field(gt=0)
+    concurrency: int = Field(gt=0)
+    ttft_ms_p50: float = Field(ge=0)
+    ttft_ms_p95: float = Field(ge=0)
+    ttft_ms_p99: float | None = Field(default=None, ge=0)
+    latency_ms_p50: float = Field(ge=0)
+    latency_ms_p95: float = Field(ge=0)
+    latency_ms_p99: float | None = Field(default=None, ge=0)
+    tokens_per_second: float = Field(gt=0)
+    peak_vram_gb: float | None = Field(default=None, ge=0)
+    kv_memory_gb: float | None = Field(default=None, ge=0)
+    gpu_utilization_pct: float | None = Field(default=None, ge=0, le=100)
+    cost_per_1k_tokens_usd: float | None = Field(default=None, ge=0)
+    warmup_iterations: int = Field(default=0, ge=0)
+    measured_iterations: int = Field(gt=0)
+    command: str
+    notes: str = ""
+
+    @field_validator("model", "gpu", "command")
+    @classmethod
+    def validate_non_empty_text(cls, value: str) -> str:
+        stripped = value.strip()
+        if not stripped:
+            raise ValueError("field must not be empty")
+        return stripped
+
+    @model_validator(mode="after")
+    def validate_percentile_order(self) -> "ServingBenchmarkResult":
+        if self.ttft_ms_p95 < self.ttft_ms_p50:
+            raise ValueError("ttft_ms_p95 must be greater than or equal to ttft_ms_p50")
+        if self.ttft_ms_p99 is not None and self.ttft_ms_p99 < self.ttft_ms_p95:
+            raise ValueError("ttft_ms_p99 must be greater than or equal to ttft_ms_p95")
+        if self.latency_ms_p95 < self.latency_ms_p50:
+            raise ValueError("latency_ms_p95 must be greater than or equal to latency_ms_p50")
+        if self.latency_ms_p99 is not None and self.latency_ms_p99 < self.latency_ms_p95:
+            raise ValueError("latency_ms_p99 must be greater than or equal to latency_ms_p95")
+        return self
 
 
 class BaselineDelta(BaseModel):

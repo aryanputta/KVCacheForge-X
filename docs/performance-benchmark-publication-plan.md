@@ -60,7 +60,8 @@ be the public proof artifact.
 
 ## Results Contract
 
-Every backend adapter should emit one JSONL row per measured run:
+Every backend adapter should emit one JSONL row per measured run. The typed
+contract is `ServingBenchmarkResult` in `kvcacheforge_x.models`.
 
 ```json
 {
@@ -84,6 +85,9 @@ Every backend adapter should emit one JSONL row per measured run:
 ```
 
 Missing hardware counters should be `null`, not estimated.
+
+Advanced backend and systems claims are gated by
+`docs/advanced-systems-proof-ladder.md`.
 
 ## Graphs To Publish
 
@@ -143,4 +147,3 @@ Benchmarked [model] inference across [backend list] on [GPU], measuring TTFT,
 p95 latency, tokens/sec, peak VRAM, and cost per 1,000 tokens; [implementation]
 reduced [metric] by [X%] versus [baseline] under [workload condition].
 ```
-

@@ -40,6 +40,7 @@ Publication plan: `docs/performance-benchmark-publication-plan.md`.
 
 - Architecture: `docs/architecture.md`
 - Current simulator benchmark snapshot: `docs/benchmark-snapshot.md`
+- Advanced systems proof ladder: `docs/advanced-systems-proof-ladder.md`
 
 ## Real Data Requirement
 

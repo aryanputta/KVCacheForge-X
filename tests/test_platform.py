@@ -15,8 +15,11 @@ from kvcacheforge_x.models import (
     KernelConfig,
     RequestTrace,
     SchedulerConfig,
+    ServingBenchmarkResult,
+    ServingBackend,
     StrategyConfig,
 )
+import pytest
 
 
 def _workload() -> list[RequestTrace]:
@@ -212,3 +215,44 @@ def test_example_scenario_pack_loads() -> None:
 
     assert any(scenario.name == "latency-budget-saturation" for scenario in scenarios)
     assert len(scenarios) >= 6
+
+
+def test_serving_benchmark_result_contract_accepts_missing_hardware_counters() -> None:
+    result = ServingBenchmarkResult(
+        backend=ServingBackend.VLLM,
+        model="meta-llama/Llama-3.1-8B-Instruct",
+        gpu="NVIDIA L4",
+        prompt_tokens=2048,
+        decode_tokens=128,
+        concurrency=8,
+        ttft_ms_p50=41.2,
+        ttft_ms_p95=71.8,
+        latency_ms_p50=310.5,
+        latency_ms_p95=522.4,
+        tokens_per_second=811.0,
+        measured_iterations=20,
+        command="python benchmarks/serve_vllm.py --model meta-llama/Llama-3.1-8B-Instruct",
+    )
+
+    assert result.backend is ServingBackend.VLLM
+    assert result.peak_vram_gb is None
+    assert result.gpu_utilization_pct is None
+
+
+def test_serving_benchmark_result_rejects_inverted_percentiles() -> None:
+    with pytest.raises(ValueError, match="ttft_ms_p95"):
+        ServingBenchmarkResult(
+            backend=ServingBackend.HUGGING_FACE_TRANSFORMERS,
+            model="m",
+            gpu="g",
+            prompt_tokens=512,
+            decode_tokens=64,
+            concurrency=1,
+            ttft_ms_p50=20.0,
+            ttft_ms_p95=10.0,
+            latency_ms_p50=100.0,
+            latency_ms_p95=120.0,
+            tokens_per_second=10.0,
+            measured_iterations=3,
+            command="python run.py",
+        )
