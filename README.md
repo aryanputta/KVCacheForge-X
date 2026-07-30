@@ -29,6 +29,18 @@ What is still missing is an integrated lab that proves how much effective comput
 - Benchmark runner that reports TTFT, TPOT, p95/p99 latency, throughput, cache hit rate, fragmentation, HBM stalls, GPU busy percentage, users per GPU, tokens per watt, and decode efficiency
 - Iterative tuning engine that ranks candidate strategies and emits bottleneck-aware recommendations
 
+## Publication Gate
+
+The simulator is a design lab, not a public performance claim by itself. Public
+resume or recruiter-facing claims should come from real serving runs against
+recognizable baselines such as Hugging Face Transformers and vLLM, with exact
+hardware, workload, and command details.
+
+Publication plan: `docs/performance-benchmark-publication-plan.md`.
+
+- Architecture: `docs/architecture.md`
+- Current simulator benchmark snapshot: `docs/benchmark-snapshot.md`
+
 ## Real Data Requirement
 
 No toy trace files are bundled in the repo. The platform is built to ingest real traces.
