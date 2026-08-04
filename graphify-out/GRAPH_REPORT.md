@@ -1,12 +1,12 @@
-# Graph Report - .  (2026-07-29)
+# Graph Report - .  (2026-07-30)
 
 ## Corpus Check
-- 25 files · ~12,472 words
+- 26 files · ~20,625 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 175 nodes · 549 edges · 11 communities detected
-- Extraction: 46% EXTRACTED · 54% INFERRED · 0% AMBIGUOUS · INFERRED: 294 edges (avg confidence: 0.66)
+- 182 nodes · 560 edges · 11 communities detected
+- Extraction: 47% EXTRACTED · 53% INFERRED · 0% AMBIGUOUS · INFERRED: 295 edges (avg confidence: 0.66)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -43,34 +43,34 @@
   tests/test_platform.py → kvcacheforge_x/models.py
 - `test_compute_amplified_strategy_beats_gpu_only_baseline()` --calls--> `run_benchmark()`  [INFERRED]
   tests/test_platform.py → benchmarks/simulator.py
-- `test_compute_amplified_strategy_beats_gpu_only_baseline()` --calls--> `recommend_optimizations()`  [INFERRED]
+- `test_tuner_ranks_multiple_strategies()` --calls--> `generate_candidate_strategies()`  [INFERRED]
   tests/test_platform.py → benchmarks/recommender.py
 
 ## Communities
 
 ### Community 0 - "Community 0"
-Cohesion: 0.13
-Nodes (22): estimate_attention_ms_per_token(), estimate_hbm_stall_pct(), estimate_l2_hit_rate(), estimate_occupancy_pct(), kernel_speedup_factor(), apply_lpx_offload(), assign_worker(), _score_request() (+14 more)
+Cohesion: 0.28
+Nodes (24): Enum, BaselineDelta, BenchmarkSummary, ClusterConfig, EvictionPolicy, KernelConfig, RequestResult, RequestTrace (+16 more)
 
 ### Community 1 - "Community 1"
-Cohesion: 0.1
-Nodes (19): BaseModel, schema(), model_field_names(), IterationCandidate, IterationSummary, LPXConfig, OutputBundle, Recommendation (+11 more)
+Cohesion: 0.16
+Nodes (23): benchmark(), iterate(), matrix(), schema(), tune(), _write_bundle(), load_cluster(), _load_csv_requests() (+15 more)
 
 ### Community 2 - "Community 2"
-Cohesion: 0.2
-Nodes (20): benchmark(), iterate(), matrix(), tune(), _write_bundle(), load_cluster(), _load_csv_requests(), _load_jsonl_requests() (+12 more)
+Cohesion: 0.14
+Nodes (19): estimate_attention_ms_per_token(), estimate_hbm_stall_pct(), estimate_l2_hit_rate(), estimate_occupancy_pct(), kernel_speedup_factor(), apply_lpx_offload(), effective_kv_bytes_per_token(), kv_compression_factor() (+11 more)
 
 ### Community 3 - "Community 3"
-Cohesion: 0.39
-Nodes (22): Enum, BaselineDelta, BenchmarkSummary, ClusterConfig, EvictionPolicy, KernelConfig, RequestResult, RequestTrace (+14 more)
+Cohesion: 0.16
+Nodes (8): CacheEntry, CacheState, remote_transfer_latency_ms(), _account_cache_stage(), _build_execution_plan(), _build_locality_hints(), test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit(), test_cache_state_skips_persistence_when_prefix_reuse_is_disabled()
 
 ### Community 4 - "Community 4"
-Cohesion: 0.18
-Nodes (4): CacheEntry, CacheState, _account_cache_stage(), test_cache_state_skips_persistence_when_prefix_reuse_is_disabled()
+Cohesion: 0.14
+Nodes (13): BaseModel, IterationCandidate, IterationSummary, LPXConfig, OutputBundle, Recommendation, ScenarioConfig, ScenarioMatrixRecord (+5 more)
 
 ### Community 5 - "Community 5"
-Cohesion: 0.45
-Nodes (14): CacheConfig, DistributedCacheConfig, SchedulerConfig, StrategyConfig, render_summary_report(), build_gpu_only_baseline(), _cluster(), test_baseline_delta_report_mode_emits_control_comparison() (+6 more)
+Cohesion: 0.44
+Nodes (14): CacheConfig, DistributedCacheConfig, SchedulerConfig, StrategyConfig, recommend_optimizations(), render_summary_report(), build_gpu_only_baseline(), _cluster() (+6 more)
 
 ### Community 6 - "Community 6"
 Cohesion: 0.2
@@ -81,12 +81,12 @@ Cohesion: 0.33
 Nodes (9): cuda_memory_gb(), gpu_name(), load_prompts(), main(), parse_args(), percentile(), run_benchmark(), test_transformers_adapter_percentile_handles_small_samples() (+1 more)
 
 ### Community 8 - "Community 8"
-Cohesion: 0.52
-Nodes (6): _apply_cluster_transforms(), _apply_request_transforms(), apply_scenario(), _apply_strategy_transforms(), run_strategy_matrix(), _weighted_score()
+Cohesion: 0.39
+Nodes (8): _apply_cluster_transforms(), _apply_request_transforms(), apply_scenario(), _apply_strategy_transforms(), _find_iteration_gaps(), run_strategy_matrix(), summarize_iterations(), _weighted_score()
 
 ### Community 9 - "Community 9"
-Cohesion: 0.67
-Nodes (2): effective_kv_bytes_per_token(), kv_compression_factor()
+Cohesion: 0.48
+Nodes (5): load_summary(), load_trace_rows(), save(), save_evidence_pipeline(), save_simulator_diagnostic()
 
 ### Community 10 - "Community 10"
 Cohesion: 0.83
@@ -95,12 +95,12 @@ Nodes (3): build_paper_backed_strategies(), _clone(), _dedupe_by_name()
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `run_benchmark()` connect `Community 0` to `Community 1`, `Community 2`, `Community 3`, `Community 4`, `Community 5`, `Community 8`?**
-  _High betweenness centrality (0.267) - this node is a cross-community bridge._
-- **Why does `CacheState` connect `Community 4` to `Community 0`, `Community 3`, `Community 5`?**
-  _High betweenness centrality (0.115) - this node is a cross-community bridge._
-- **Why does `run_strategy_matrix()` connect `Community 8` to `Community 0`, `Community 1`, `Community 2`, `Community 5`?**
-  _High betweenness centrality (0.095) - this node is a cross-community bridge._
+- **Why does `run_benchmark()` connect `Community 2` to `Community 0`, `Community 1`, `Community 3`, `Community 5`, `Community 8`?**
+  _High betweenness centrality (0.252) - this node is a cross-community bridge._
+- **Why does `CacheState` connect `Community 3` to `Community 0`, `Community 2`, `Community 5`?**
+  _High betweenness centrality (0.117) - this node is a cross-community bridge._
+- **Why does `run_strategy_matrix()` connect `Community 8` to `Community 1`, `Community 2`, `Community 4`, `Community 5`?**
+  _High betweenness centrality (0.090) - this node is a cross-community bridge._
 - **Are the 22 inferred relationships involving `run_benchmark()` (e.g. with `test_compute_amplified_strategy_beats_gpu_only_baseline()` and `test_baseline_delta_report_mode_emits_control_comparison()`) actually correct?**
   _`run_benchmark()` has 22 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 15 inferred relationships involving `CacheState` (e.g. with `CacheConfig` and `DistributedCacheConfig`) actually correct?**

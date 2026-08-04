@@ -27,7 +27,7 @@
       "source_file": "distributed_cache/prefix_mesh.py",
       "source_location": "L1",
       "id": "distributed_cache_prefix_mesh_py",
-      "community": 0,
+      "community": 3,
       "norm_label": "prefix_mesh.py"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "distributed_cache/prefix_mesh.py",
       "source_location": "L4",
       "id": "prefix_mesh_remote_transfer_latency_ms",
-      "community": 0,
+      "community": 3,
       "norm_label": "remote_transfer_latency_ms()"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "lpx_runtime/offload.py",
       "source_location": "L1",
       "id": "lpx_runtime_offload_py",
-      "community": 0,
+      "community": 2,
       "norm_label": "offload.py"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "lpx_runtime/offload.py",
       "source_location": "L9",
       "id": "offload_offloadresult",
-      "community": 3,
+      "community": 0,
       "norm_label": "offloadresult"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "lpx_runtime/offload.py",
       "source_location": "L16",
       "id": "offload_apply_lpx_offload",
-      "community": 0,
+      "community": 2,
       "norm_label": "apply_lpx_offload()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "tests/test_platform.py",
       "source_location": "L105",
       "id": "test_platform_test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit",
-      "community": 5,
+      "community": 3,
       "norm_label": "test_cache_state_keeps_longest_prefix_copy_and_best_remote_hit()"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "tests/test_platform.py",
       "source_location": "L123",
       "id": "test_platform_test_cache_state_skips_persistence_when_prefix_reuse_is_disabled",
-      "community": 4,
+      "community": 3,
       "norm_label": "test_cache_state_skips_persistence_when_prefix_reuse_is_disabled()"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "tests/test_platform.py",
       "source_location": "L214",
       "id": "test_platform_test_example_scenario_pack_loads",
-      "community": 2,
+      "community": 1,
       "norm_label": "test_example_scenario_pack_loads()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "tests/test_platform.py",
       "source_location": "L221",
       "id": "test_platform_test_serving_benchmark_result_contract_accepts_missing_hardware_counters",
-      "community": 1,
+      "community": 4,
       "norm_label": "test_serving_benchmark_result_contract_accepts_missing_hardware_counters()"
     },
     {
@@ -189,7 +189,7 @@
       "source_file": "tests/test_platform.py",
       "source_location": "L243",
       "id": "test_platform_test_serving_benchmark_result_rejects_inverted_percentiles",
-      "community": 1,
+      "community": 4,
       "norm_label": "test_serving_benchmark_result_rejects_inverted_percentiles()"
     },
     {
@@ -211,6 +211,69 @@
       "norm_label": "test_transformers_adapter_percentile_handles_small_samples()"
     },
     {
+      "label": "make_showcase_figures.py",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L1",
+      "id": "docs_paper_make_showcase_figures_py",
+      "community": 9,
+      "norm_label": "make_showcase_figures.py"
+    },
+    {
+      "label": "use_paper_style()",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L20",
+      "id": "make_showcase_figures_use_paper_style",
+      "community": 9,
+      "norm_label": "use_paper_style()"
+    },
+    {
+      "label": "save()",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L49",
+      "id": "make_showcase_figures_save",
+      "community": 9,
+      "norm_label": "save()"
+    },
+    {
+      "label": "load_summary()",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L57",
+      "id": "make_showcase_figures_load_summary",
+      "community": 9,
+      "norm_label": "load_summary()"
+    },
+    {
+      "label": "load_trace_rows()",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L73",
+      "id": "make_showcase_figures_load_trace_rows",
+      "community": 9,
+      "norm_label": "load_trace_rows()"
+    },
+    {
+      "label": "save_evidence_pipeline()",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L83",
+      "id": "make_showcase_figures_save_evidence_pipeline",
+      "community": 9,
+      "norm_label": "save_evidence_pipeline()"
+    },
+    {
+      "label": "save_simulator_diagnostic()",
+      "file_type": "code",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L135",
+      "id": "make_showcase_figures_save_simulator_diagnostic",
+      "community": 9,
+      "norm_label": "save_simulator_diagnostic()"
+    },
+    {
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "quantization/__init__.py",
@@ -225,7 +288,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L1",
       "id": "quantization_policies_py",
-      "community": 9,
+      "community": 2,
       "norm_label": "policies.py"
     },
     {
@@ -234,7 +297,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L4",
       "id": "policies_kv_compression_factor",
-      "community": 9,
+      "community": 2,
       "norm_label": "kv_compression_factor()"
     },
     {
@@ -243,7 +306,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L8",
       "id": "policies_effective_kv_bytes_per_token",
-      "community": 9,
+      "community": 2,
       "norm_label": "effective_kv_bytes_per_token()"
     },
     {
@@ -252,7 +315,7 @@
       "source_file": "quantization/policies.py",
       "source_location": "L12",
       "id": "policies_quality_guardrail_penalty",
-      "community": 9,
+      "community": 2,
       "norm_label": "quality_guardrail_penalty()"
     },
     {
@@ -270,7 +333,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L1",
       "id": "cache_engine_policies_py",
-      "community": 4,
+      "community": 3,
       "norm_label": "policies.py"
     },
     {
@@ -279,7 +342,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L11",
       "id": "policies_cacheentry",
-      "community": 4,
+      "community": 3,
       "norm_label": "cacheentry"
     },
     {
@@ -288,7 +351,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L24",
       "id": "policies_allocated_tokens",
-      "community": 4,
+      "community": 3,
       "norm_label": "allocated_tokens()"
     },
     {
@@ -297,7 +360,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L29",
       "id": "policies_lookupresult",
-      "community": 3,
+      "community": 0,
       "norm_label": "lookupresult"
     },
     {
@@ -306,7 +369,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L36",
       "id": "policies_cachestate",
-      "community": 4,
+      "community": 3,
       "norm_label": "cachestate"
     },
     {
@@ -315,7 +378,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L37",
       "id": "policies_cachestate_init",
-      "community": 4,
+      "community": 3,
       "norm_label": ".__init__()"
     },
     {
@@ -324,7 +387,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L54",
       "id": "policies_cachestate_preview",
-      "community": 0,
+      "community": 3,
       "norm_label": ".preview()"
     },
     {
@@ -333,7 +396,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L57",
       "id": "policies_cachestate_lookup",
-      "community": 0,
+      "community": 3,
       "norm_label": ".lookup()"
     },
     {
@@ -342,7 +405,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L105",
       "id": "policies_cachestate_store",
-      "community": 4,
+      "community": 3,
       "norm_label": ".store()"
     },
     {
@@ -351,7 +414,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L128",
       "id": "policies_cachestate_page_size_tokens_for",
-      "community": 4,
+      "community": 3,
       "norm_label": ".page_size_tokens_for()"
     },
     {
@@ -360,7 +423,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L137",
       "id": "policies_cachestate_current_allocated_tokens",
-      "community": 4,
+      "community": 3,
       "norm_label": ".current_allocated_tokens()"
     },
     {
@@ -369,7 +432,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L140",
       "id": "policies_cachestate_current_live_tokens",
-      "community": 4,
+      "community": 2,
       "norm_label": ".current_live_tokens()"
     },
     {
@@ -378,7 +441,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L143",
       "id": "policies_cachestate_total_allocated_tokens",
-      "community": 4,
+      "community": 3,
       "norm_label": ".total_allocated_tokens()"
     },
     {
@@ -387,7 +450,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L146",
       "id": "policies_cachestate_total_fragmentation_rate",
-      "community": 0,
+      "community": 2,
       "norm_label": ".total_fragmentation_rate()"
     },
     {
@@ -396,7 +459,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L157",
       "id": "policies_cachestate_ensure_capacity",
-      "community": 4,
+      "community": 3,
       "norm_label": "._ensure_capacity()"
     },
     {
@@ -405,7 +468,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L165",
       "id": "policies_cachestate_pick_victim",
-      "community": 4,
+      "community": 3,
       "norm_label": "._pick_victim()"
     },
     {
@@ -414,7 +477,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L175",
       "id": "policies_cachestate_prefix_priority_score",
-      "community": 4,
+      "community": 3,
       "norm_label": "._prefix_priority_score()"
     },
     {
@@ -423,7 +486,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L180",
       "id": "policies_cachestate_sla_priority_score",
-      "community": 4,
+      "community": 3,
       "norm_label": "._sla_priority_score()"
     },
     {
@@ -432,7 +495,7 @@
       "source_file": "cache_engine/policies.py",
       "source_location": "L185",
       "id": "policies_cachestate_burst_reserve_victim",
-      "community": 4,
+      "community": 3,
       "norm_label": "._burst_reserve_victim()"
     },
     {
@@ -450,7 +513,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L1",
       "id": "dashboards_reports_py",
-      "community": 2,
+      "community": 1,
       "norm_label": "reports.py"
     },
     {
@@ -468,7 +531,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L93",
       "id": "reports_render_tuning_report",
-      "community": 2,
+      "community": 1,
       "norm_label": "render_tuning_report()"
     },
     {
@@ -477,7 +540,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L112",
       "id": "reports_render_matrix_report",
-      "community": 2,
+      "community": 1,
       "norm_label": "render_matrix_report()"
     },
     {
@@ -486,7 +549,7 @@
       "source_file": "dashboards/reports.py",
       "source_location": "L137",
       "id": "reports_render_iteration_report",
-      "community": 2,
+      "community": 1,
       "norm_label": "render_iteration_report()"
     },
     {
@@ -540,7 +603,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L19",
       "id": "scenarios_default_scenarios",
-      "community": 2,
+      "community": 1,
       "norm_label": "default_scenarios()"
     },
     {
@@ -567,7 +630,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L108",
       "id": "scenarios_summarize_iterations",
-      "community": 1,
+      "community": 8,
       "norm_label": "summarize_iterations()"
     },
     {
@@ -612,7 +675,7 @@
       "source_file": "benchmarks/scenarios.py",
       "source_location": "L193",
       "id": "scenarios_find_iteration_gaps",
-      "community": 1,
+      "community": 8,
       "norm_label": "_find_iteration_gaps()"
     },
     {
@@ -702,7 +765,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L1",
       "id": "benchmarks_simulator_py",
-      "community": 0,
+      "community": 2,
       "norm_label": "simulator.py"
     },
     {
@@ -711,7 +774,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L32",
       "id": "simulator_livekvallocation",
-      "community": 3,
+      "community": 0,
       "norm_label": "livekvallocation"
     },
     {
@@ -720,7 +783,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L39",
       "id": "simulator_livekvsnapshot",
-      "community": 3,
+      "community": 0,
       "norm_label": "livekvsnapshot"
     },
     {
@@ -729,7 +792,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L44",
       "id": "simulator_livekvtracker",
-      "community": 3,
+      "community": 0,
       "norm_label": "livekvtracker"
     },
     {
@@ -738,7 +801,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L45",
       "id": "simulator_livekvtracker_init",
-      "community": 3,
+      "community": 0,
       "norm_label": ".__init__()"
     },
     {
@@ -747,7 +810,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L49",
       "id": "simulator_livekvtracker_snapshot",
-      "community": 4,
+      "community": 0,
       "norm_label": ".snapshot()"
     },
     {
@@ -756,7 +819,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L58",
       "id": "simulator_livekvtracker_add_allocation",
-      "community": 4,
+      "community": 0,
       "norm_label": ".add_allocation()"
     },
     {
@@ -765,7 +828,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L64",
       "id": "simulator_livekvtracker_prune",
-      "community": 4,
+      "community": 0,
       "norm_label": "._prune()"
     },
     {
@@ -774,7 +837,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L69",
       "id": "simulator_executionplan",
-      "community": 3,
+      "community": 0,
       "norm_label": "executionplan"
     },
     {
@@ -783,7 +846,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L83",
       "id": "simulator_prefillstageresult",
-      "community": 3,
+      "community": 0,
       "norm_label": "prefillstageresult"
     },
     {
@@ -792,7 +855,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L90",
       "id": "simulator_decodestageresult",
-      "community": 3,
+      "community": 0,
       "norm_label": "decodestageresult"
     },
     {
@@ -801,7 +864,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L100",
       "id": "simulator_powerstageresult",
-      "community": 3,
+      "community": 0,
       "norm_label": "powerstageresult"
     },
     {
@@ -810,7 +873,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L105",
       "id": "simulator_run_benchmark",
-      "community": 0,
+      "community": 2,
       "norm_label": "run_benchmark()"
     },
     {
@@ -828,7 +891,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L235",
       "id": "simulator_compute_baseline_delta",
-      "community": 0,
+      "community": 2,
       "norm_label": "compute_baseline_delta()"
     },
     {
@@ -837,7 +900,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L251",
       "id": "simulator_initialize_workers",
-      "community": 0,
+      "community": 2,
       "norm_label": "_initialize_workers()"
     },
     {
@@ -846,7 +909,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L258",
       "id": "simulator_initialize_cache_state",
-      "community": 0,
+      "community": 2,
       "norm_label": "_initialize_cache_state()"
     },
     {
@@ -855,7 +918,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L268",
       "id": "simulator_build_execution_plan",
-      "community": 0,
+      "community": 3,
       "norm_label": "_build_execution_plan()"
     },
     {
@@ -864,7 +927,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L302",
       "id": "simulator_build_locality_hints",
-      "community": 0,
+      "community": 3,
       "norm_label": "_build_locality_hints()"
     },
     {
@@ -873,7 +936,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L318",
       "id": "simulator_run_prefill_stage",
-      "community": 0,
+      "community": 2,
       "norm_label": "_run_prefill_stage()"
     },
     {
@@ -882,7 +945,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L329",
       "id": "simulator_run_decode_stage",
-      "community": 0,
+      "community": 2,
       "norm_label": "_run_decode_stage()"
     },
     {
@@ -891,7 +954,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L374",
       "id": "simulator_account_power_stage",
-      "community": 0,
+      "community": 2,
       "norm_label": "_account_power_stage()"
     },
     {
@@ -900,7 +963,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L387",
       "id": "simulator_account_cache_stage",
-      "community": 4,
+      "community": 3,
       "norm_label": "_account_cache_stage()"
     },
     {
@@ -909,7 +972,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L407",
       "id": "simulator_update_worker",
-      "community": 0,
+      "community": 2,
       "norm_label": "_update_worker()"
     },
     {
@@ -918,7 +981,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L412",
       "id": "simulator_summarize_results",
-      "community": 0,
+      "community": 2,
       "norm_label": "_summarize_results()"
     },
     {
@@ -927,7 +990,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L472",
       "id": "simulator_safe_pct_delta",
-      "community": 0,
+      "community": 2,
       "norm_label": "_safe_pct_delta()"
     },
     {
@@ -936,7 +999,7 @@
       "source_file": "benchmarks/simulator.py",
       "source_location": "L478",
       "id": "simulator_percentile",
-      "community": 0,
+      "community": 2,
       "norm_label": "_percentile()"
     },
     {
@@ -954,7 +1017,7 @@
       "source_file": "benchmarks/recommender.py",
       "source_location": "L15",
       "id": "recommender_recommend_optimizations",
-      "community": 1,
+      "community": 5,
       "norm_label": "recommend_optimizations()"
     },
     {
@@ -963,7 +1026,7 @@
       "source_file": "benchmarks/recommender.py",
       "source_location": "L68",
       "id": "recommender_generate_candidate_strategies",
-      "community": 2,
+      "community": 1,
       "norm_label": "generate_candidate_strategies()"
     },
     {
@@ -981,7 +1044,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_models_py",
-      "community": 1,
+      "community": 4,
       "norm_label": "models.py"
     },
     {
@@ -990,7 +1053,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L9",
       "id": "models_evictionpolicy",
-      "community": 3,
+      "community": 0,
       "norm_label": "evictionpolicy"
     },
     {
@@ -999,7 +1062,7 @@
       "source_file": "",
       "source_location": "",
       "id": "str",
-      "community": 3,
+      "community": 0,
       "norm_label": "str"
     },
     {
@@ -1008,7 +1071,7 @@
       "source_file": "",
       "source_location": "",
       "id": "enum",
-      "community": 3,
+      "community": 0,
       "norm_label": "enum"
     },
     {
@@ -1017,7 +1080,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L16",
       "id": "models_schedulerpolicy",
-      "community": 3,
+      "community": 0,
       "norm_label": "schedulerpolicy"
     },
     {
@@ -1026,7 +1089,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L23",
       "id": "models_servingbackend",
-      "community": 3,
+      "community": 0,
       "norm_label": "servingbackend"
     },
     {
@@ -1035,7 +1098,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L31",
       "id": "models_requesttrace",
-      "community": 3,
+      "community": 0,
       "norm_label": "requesttrace"
     },
     {
@@ -1044,7 +1107,7 @@
       "source_file": "",
       "source_location": "",
       "id": "basemodel",
-      "community": 1,
+      "community": 4,
       "norm_label": "basemodel"
     },
     {
@@ -1053,7 +1116,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L46",
       "id": "models_lpxconfig",
-      "community": 1,
+      "community": 4,
       "norm_label": "lpxconfig"
     },
     {
@@ -1062,7 +1125,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L56",
       "id": "models_clusterconfig",
-      "community": 3,
+      "community": 0,
       "norm_label": "clusterconfig"
     },
     {
@@ -1071,7 +1134,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L72",
       "id": "models_total_gpus",
-      "community": 1,
+      "community": 4,
       "norm_label": "total_gpus()"
     },
     {
@@ -1089,7 +1152,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L92",
       "id": "models_validate_bits",
-      "community": 1,
+      "community": 4,
       "norm_label": "validate_bits()"
     },
     {
@@ -1098,7 +1161,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L98",
       "id": "models_compression_factor",
-      "community": 1,
+      "community": 4,
       "norm_label": "compression_factor()"
     },
     {
@@ -1107,7 +1170,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L102",
       "id": "models_effective_capacity_tokens",
-      "community": 1,
+      "community": 4,
       "norm_label": "effective_capacity_tokens()"
     },
     {
@@ -1125,7 +1188,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L116",
       "id": "models_kernelconfig",
-      "community": 3,
+      "community": 0,
       "norm_label": "kernelconfig"
     },
     {
@@ -1152,7 +1215,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L148",
       "id": "models_requestresult",
-      "community": 3,
+      "community": 0,
       "norm_label": "requestresult"
     },
     {
@@ -1161,7 +1224,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L172",
       "id": "models_benchmarksummary",
-      "community": 3,
+      "community": 0,
       "norm_label": "benchmarksummary"
     },
     {
@@ -1170,7 +1233,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L204",
       "id": "models_servingbenchmarkresult",
-      "community": 1,
+      "community": 4,
       "norm_label": "servingbenchmarkresult"
     },
     {
@@ -1179,7 +1242,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L231",
       "id": "models_validate_non_empty_text",
-      "community": 1,
+      "community": 4,
       "norm_label": "validate_non_empty_text()"
     },
     {
@@ -1188,7 +1251,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L238",
       "id": "models_validate_percentile_order",
-      "community": 1,
+      "community": 4,
       "norm_label": "validate_percentile_order()"
     },
     {
@@ -1197,7 +1260,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L250",
       "id": "models_baselinedelta",
-      "community": 3,
+      "community": 0,
       "norm_label": "baselinedelta"
     },
     {
@@ -1206,7 +1269,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L264",
       "id": "models_recommendation",
-      "community": 1,
+      "community": 4,
       "norm_label": "recommendation"
     },
     {
@@ -1215,7 +1278,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L270",
       "id": "models_outputbundle",
-      "community": 1,
+      "community": 4,
       "norm_label": "outputbundle"
     },
     {
@@ -1224,7 +1287,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L275",
       "id": "models_tuningrecord",
-      "community": 1,
+      "community": 4,
       "norm_label": "tuningrecord"
     },
     {
@@ -1233,7 +1296,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L285",
       "id": "models_schemabundle",
-      "community": 1,
+      "community": 4,
       "norm_label": "schemabundle"
     },
     {
@@ -1242,7 +1305,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L292",
       "id": "models_ensure_non_empty",
-      "community": 1,
+      "community": 4,
       "norm_label": "ensure_non_empty()"
     },
     {
@@ -1251,7 +1314,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L298",
       "id": "models_scenarioconfig",
-      "community": 1,
+      "community": 4,
       "norm_label": "scenarioconfig"
     },
     {
@@ -1260,7 +1323,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L316",
       "id": "models_scenariomatrixrecord",
-      "community": 1,
+      "community": 4,
       "norm_label": "scenariomatrixrecord"
     },
     {
@@ -1269,7 +1332,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L328",
       "id": "models_iterationcandidate",
-      "community": 1,
+      "community": 4,
       "norm_label": "iterationcandidate"
     },
     {
@@ -1278,7 +1341,7 @@
       "source_file": "kvcacheforge_x/models.py",
       "source_location": "L339",
       "id": "models_iterationsummary",
-      "community": 1,
+      "community": 4,
       "norm_label": "iterationsummary"
     },
     {
@@ -1287,7 +1350,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_io_py",
-      "community": 2,
+      "community": 1,
       "norm_label": "io.py"
     },
     {
@@ -1296,7 +1359,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L15",
       "id": "io_load_requests",
-      "community": 2,
+      "community": 1,
       "norm_label": "load_requests()"
     },
     {
@@ -1305,7 +1368,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L24",
       "id": "io_load_jsonl_requests",
-      "community": 2,
+      "community": 1,
       "norm_label": "_load_jsonl_requests()"
     },
     {
@@ -1314,7 +1377,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L35",
       "id": "io_load_csv_requests",
-      "community": 2,
+      "community": 1,
       "norm_label": "_load_csv_requests()"
     },
     {
@@ -1323,7 +1386,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L44",
       "id": "io_load_cluster",
-      "community": 2,
+      "community": 1,
       "norm_label": "load_cluster()"
     },
     {
@@ -1332,7 +1395,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L48",
       "id": "io_load_strategy",
-      "community": 2,
+      "community": 1,
       "norm_label": "load_strategy()"
     },
     {
@@ -1341,7 +1404,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L52",
       "id": "io_load_scenarios",
-      "community": 2,
+      "community": 1,
       "norm_label": "load_scenarios()"
     },
     {
@@ -1350,7 +1413,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L59",
       "id": "io_load_model",
-      "community": 2,
+      "community": 1,
       "norm_label": "_load_model()"
     },
     {
@@ -1359,7 +1422,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L63",
       "id": "io_write_json",
-      "community": 2,
+      "community": 1,
       "norm_label": "write_json()"
     },
     {
@@ -1368,7 +1431,7 @@
       "source_file": "kvcacheforge_x/io.py",
       "source_location": "L71",
       "id": "io_write_markdown",
-      "community": 2,
+      "community": 1,
       "norm_label": "write_markdown()"
     },
     {
@@ -1395,7 +1458,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L1",
       "id": "kvcacheforge_x_cli_py",
-      "community": 2,
+      "community": 1,
       "norm_label": "cli.py"
     },
     {
@@ -1404,7 +1467,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L25",
       "id": "cli_write_bundle",
-      "community": 2,
+      "community": 1,
       "norm_label": "_write_bundle()"
     },
     {
@@ -1422,7 +1485,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L60",
       "id": "cli_benchmark",
-      "community": 2,
+      "community": 1,
       "norm_label": "benchmark()"
     },
     {
@@ -1431,7 +1494,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L88",
       "id": "cli_tune",
-      "community": 2,
+      "community": 1,
       "norm_label": "tune()"
     },
     {
@@ -1440,7 +1503,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L107",
       "id": "cli_matrix",
-      "community": 2,
+      "community": 1,
       "norm_label": "matrix()"
     },
     {
@@ -1449,7 +1512,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L127",
       "id": "cli_iterate",
-      "community": 2,
+      "community": 1,
       "norm_label": "iterate()"
     },
     {
@@ -1458,7 +1521,7 @@
       "source_file": "kvcacheforge_x/cli.py",
       "source_location": "L148",
       "id": "cli_main",
-      "community": 2,
+      "community": 1,
       "norm_label": "main()"
     },
     {
@@ -1476,7 +1539,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L1",
       "id": "cuda_kernels_cost_model_py",
-      "community": 0,
+      "community": 2,
       "norm_label": "cost_model.py"
     },
     {
@@ -1485,7 +1548,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L7",
       "id": "cost_model_kernel_speedup_factor",
-      "community": 0,
+      "community": 2,
       "norm_label": "kernel_speedup_factor()"
     },
     {
@@ -1494,7 +1557,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L22",
       "id": "cost_model_estimate_attention_ms_per_token",
-      "community": 0,
+      "community": 2,
       "norm_label": "estimate_attention_ms_per_token()"
     },
     {
@@ -1503,7 +1566,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L47",
       "id": "cost_model_estimate_hbm_stall_pct",
-      "community": 0,
+      "community": 2,
       "norm_label": "estimate_hbm_stall_pct()"
     },
     {
@@ -1512,7 +1575,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L73",
       "id": "cost_model_estimate_l2_hit_rate",
-      "community": 0,
+      "community": 2,
       "norm_label": "estimate_l2_hit_rate()"
     },
     {
@@ -1521,7 +1584,7 @@
       "source_file": "cuda_kernels/cost_model.py",
       "source_location": "L88",
       "id": "cost_model_estimate_occupancy_pct",
-      "community": 0,
+      "community": 2,
       "norm_label": "estimate_occupancy_pct()"
     },
     {
@@ -1548,7 +1611,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L11",
       "id": "policies_workerstate",
-      "community": 3,
+      "community": 0,
       "norm_label": "workerstate"
     },
     {
@@ -1557,7 +1620,7 @@
       "source_file": "schedulers/policies.py",
       "source_location": "L19",
       "id": "policies_localityhint",
-      "community": 3,
+      "community": 0,
       "norm_label": "localityhint"
     },
     {
@@ -2875,6 +2938,138 @@
       "_tgt": "serve_transformers_percentile",
       "source": "test_platform_test_transformers_adapter_percentile_handles_small_samples",
       "target": "serve_transformers_percentile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_src": "docs_paper_make_showcase_figures_py",
+      "_tgt": "make_showcase_figures_use_paper_style",
+      "source": "docs_paper_make_showcase_figures_py",
+      "target": "make_showcase_figures_use_paper_style",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "_src": "docs_paper_make_showcase_figures_py",
+      "_tgt": "make_showcase_figures_save",
+      "source": "docs_paper_make_showcase_figures_py",
+      "target": "make_showcase_figures_save",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_src": "docs_paper_make_showcase_figures_py",
+      "_tgt": "make_showcase_figures_load_summary",
+      "source": "docs_paper_make_showcase_figures_py",
+      "target": "make_showcase_figures_load_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_src": "docs_paper_make_showcase_figures_py",
+      "_tgt": "make_showcase_figures_load_trace_rows",
+      "source": "docs_paper_make_showcase_figures_py",
+      "target": "make_showcase_figures_load_trace_rows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_src": "docs_paper_make_showcase_figures_py",
+      "_tgt": "make_showcase_figures_save_evidence_pipeline",
+      "source": "docs_paper_make_showcase_figures_py",
+      "target": "make_showcase_figures_save_evidence_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L135",
+      "weight": 1.0,
+      "_src": "docs_paper_make_showcase_figures_py",
+      "_tgt": "make_showcase_figures_save_simulator_diagnostic",
+      "source": "docs_paper_make_showcase_figures_py",
+      "target": "make_showcase_figures_save_simulator_diagnostic",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L132",
+      "weight": 1.0,
+      "_src": "make_showcase_figures_save_evidence_pipeline",
+      "_tgt": "make_showcase_figures_save",
+      "source": "make_showcase_figures_save",
+      "target": "make_showcase_figures_save_evidence_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_src": "make_showcase_figures_save_simulator_diagnostic",
+      "_tgt": "make_showcase_figures_save",
+      "source": "make_showcase_figures_save",
+      "target": "make_showcase_figures_save_simulator_diagnostic",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "_src": "make_showcase_figures_save_evidence_pipeline",
+      "_tgt": "make_showcase_figures_load_summary",
+      "source": "make_showcase_figures_load_summary",
+      "target": "make_showcase_figures_save_evidence_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "make_showcase_figures_save_evidence_pipeline",
+      "_tgt": "make_showcase_figures_load_trace_rows",
+      "source": "make_showcase_figures_load_trace_rows",
+      "target": "make_showcase_figures_save_evidence_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "docs/paper/make_showcase_figures.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_src": "make_showcase_figures_save_evidence_pipeline",
+      "_tgt": "str",
+      "source": "make_showcase_figures_save_evidence_pipeline",
+      "target": "str"
     },
     {
       "relation": "contains",

@@ -3,3 +3,13 @@ __pycache__/
 *.pyc
 reports/generated/
 
+
+# Tool cache and LaTeX build output. Regenerated on every run; not source.
+graphify-out/cache/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.Rhistory
