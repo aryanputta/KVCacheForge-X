@@ -72,7 +72,7 @@ Cluster and strategy configs live in `deploy/`.
 ## Quick Start
 
 ```bash
-cd /Users/srini/KVCacheForge-X
+cd KVCacheForge-X
 python3 -m pytest
 
 # Benchmark one trace with the example cluster and strategy.
@@ -116,7 +116,7 @@ The repo now generates research-grounded strategy packs before tuning or scenari
 - `nim-ifb-pagedattention`: in-flight batching, paged KV management, and replay-friendly kernels under a latency budget
 - `forge-compute-amplified`: fused profile that combines reuse, memory relief, transfer tuning, and LPX offload
 
-These packs are derived from the local Brain notes for `Preble`, `LayerKV`, `FlowKV`, `KVDirect`, and the raw NVIDIA inference optimization notes.
+These packs are derived from the papers on `Preble`, `LayerKV`, `FlowKV`, `KVDirect`, and the raw NVIDIA inference optimization notes.
 
 ## Master Build Prompt
 
